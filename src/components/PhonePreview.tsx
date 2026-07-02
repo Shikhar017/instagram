@@ -3,10 +3,10 @@
 import Image from "next/image";
 
 interface Props {
-  image: string;
+  image?: string;
 }
 
-export default function PhoneFrame({ image }: Props) {
+export default function PhoneFrame({ image = "/hero-collage.png" }: Props) {
   return (
     <div
       className="
